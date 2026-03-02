@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>My Swap & Bridge</title>
+  <script src="https://unpkg.com/@lifi/widget@latest"></script>
+</head>
+
+<body style="background:#0f0f0f; color:white; font-family:sans-serif; text-align:center;">
+
+<h2>⚡ Mehedi Swap & Bridge</h2>
+
+<div id="widget-container" style="width:420px; margin: auto;"></div>
+
+<script>
+  LiFiWidget.createWidget({
+    container: 'widget-container',
+
+    integrator: "BDExchange",   // ← Put your integrator ID here
+
+    theme: {
+      palette: {
+        primary: { main: "#00ff99" },
+        secondary: { main: "#111111" }
+      },
+      shape: {
+        borderRadius: 12
+      }
+    },
+
+    appearance: "dark"
+  });
+</script>
+
+</body>
+</html>
